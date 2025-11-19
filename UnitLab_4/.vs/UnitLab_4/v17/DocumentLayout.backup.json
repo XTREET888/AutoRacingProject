@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2516C965-F70C-44D1-9F69-38633886164F}|UnitLab_4.csproj|c:\\users\\marsh\\source\\repos\\unitlab_4\\tests\\raceeventservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516C965-F70C-44D1-9F69-38633886164F}|UnitLab_4.csproj|solutionrelative:tests\\raceeventservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516C965-F70C-44D1-9F69-38633886164F}|UnitLab_4.csproj|c:\\users\\marsh\\source\\repos\\unitlab_4\\services\\raceeventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516C965-F70C-44D1-9F69-38633886164F}|UnitLab_4.csproj|solutionrelative:services\\raceeventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516C965-F70C-44D1-9F69-38633886164F}|UnitLab_4.csproj|c:\\users\\marsh\\source\\repos\\unitlab_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516C965-F70C-44D1-9F69-38633886164F}|UnitLab_4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:10:38.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RaceEventServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\Tests\\RaceEventServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\RaceEventServiceTests.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\Tests\\RaceEventServiceTests.cs*",
+              "RelativeToolTip": "Tests\\RaceEventServiceTests.cs*",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwB0AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:30:26.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RaceEventService.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\Services\\RaceEventService.cs",
+              "RelativeDocumentMoniker": "Services\\RaceEventService.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\UnitLab_4\\Services\\RaceEventService.cs",
+              "RelativeToolTip": "Services\\RaceEventService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:27:53.49Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

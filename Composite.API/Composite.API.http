@@ -1,0 +1,6 @@
+@Composite.API_HostAddress = http://localhost:5027
+
+GET {{Composite.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

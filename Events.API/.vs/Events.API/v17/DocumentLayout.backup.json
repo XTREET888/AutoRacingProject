@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marsh\\source\\repos\\Events.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EventsDB/True/SqlTable/dbo.Events.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ApplicationsDB/True/SqlTable/dbo.Applications.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F51CD-E62B-49C4-B42E-A2DD40B3767C}|..\\Composite.API\\Composite.API.csproj|c:\\users\\marsh\\source\\repos\\composite.api\\controllers\\compositecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F51CD-E62B-49C4-B42E-A2DD40B3767C}|..\\Composite.API\\Composite.API.csproj|c:\\users\\marsh\\source\\repos\\composite.api\\models\\eventapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61FBBC59-4935-454A-B513-637EA3A774F8}|..\\Applications.API\\Applications.API.csproj|c:\\users\\marsh\\source\\repos\\applications.api\\controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61FBBC59-4935-454A-B513-637EA3A774F8}|..\\Applications.API\\Applications.API.csproj|c:\\users\\marsh\\source\\repos\\applications.api\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E2F1A5-0601-4B6B-93FF-8DF97F4A2E0F}|Events.API.csproj|c:\\users\\marsh\\source\\repos\\events.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E2F1A5-0601-4B6B-93FF-8DF97F4A2E0F}|Events.API.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E2F1A5-0601-4B6B-93FF-8DF97F4A2E0F}|Events.API.csproj|c:\\users\\marsh\\source\\repos\\events.api\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E2F1A5-0601-4B6B-93FF-8DF97F4A2E0F}|Events.API.csproj|solutionrelative:models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E2F1A5-0601-4B6B-93FF-8DF97F4A2E0F}|Events.API.csproj|c:\\users\\marsh\\source\\repos\\events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E2F1A5-0601-4B6B-93FF-8DF97F4A2E0F}|Events.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F51CD-E62B-49C4-B42E-A2DD40B3767C}|..\\Composite.API\\Composite.API.csproj|c:\\users\\marsh\\source\\repos\\composite.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Events [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EventsDB/True/SqlTable/dbo.Events.sql",
+              "ToolTip": "dbo.Events [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-13T19:49:15.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Applications [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ApplicationsDB/True/SqlTable/dbo.Applications.sql",
+              "ToolTip": "dbo.Applications [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-13T19:48:39.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationsController.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Applications.API\\Controllers\\ApplicationsController.cs",
+              "RelativeDocumentMoniker": "..\\Applications.API\\Controllers\\ApplicationsController.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Applications.API\\Controllers\\ApplicationsController.cs",
+              "RelativeToolTip": "..\\Applications.API\\Controllers\\ApplicationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:13:30.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Applications.API\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "..\\Applications.API\\Models\\Application.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Applications.API\\Models\\Application.cs",
+              "RelativeToolTip": "..\\Applications.API\\Models\\Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:12:14.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Events.API\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Events.API\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:09:06.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Events.API\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Models\\Event.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Events.API\\Models\\Event.cs",
+              "RelativeToolTip": "Models\\Event.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:07:50.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompositeController.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Composite.API\\Controllers\\CompositeController.cs",
+              "RelativeDocumentMoniker": "..\\Composite.API\\Controllers\\CompositeController.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Composite.API\\Controllers\\CompositeController.cs",
+              "RelativeToolTip": "..\\Composite.API\\Controllers\\CompositeController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:31:24.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventApplication.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Composite.API\\Models\\EventApplication.cs",
+              "RelativeDocumentMoniker": "..\\Composite.API\\Models\\EventApplication.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Composite.API\\Models\\EventApplication.cs",
+              "RelativeToolTip": "..\\Composite.API\\Models\\EventApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:31:20.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Events.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Events.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:31:14.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\marsh\\source\\repos\\Composite.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\Composite.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\marsh\\source\\repos\\Composite.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\Composite.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T18:21:06.168Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
